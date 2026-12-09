@@ -906,7 +906,7 @@ RIHA.initCountdown = function () {
 
     // Birthday date
     // Change this date when the actual birthday is confirmed.
-    const birthdayDate = new Date("2027-02-026T00:00:00");
+    const birthdayDate = new Date("2027-02-26T00:00:00");
 
     const daysElement = document.querySelector("#countdown-days");
     const hoursElement = document.querySelector("#countdown-hours");
