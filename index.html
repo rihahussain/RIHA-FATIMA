@@ -1,409 +1,407 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0b0715">
-    <meta name="description" content="A special birthday universe made for Riha Fatima">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#120b18">
+
+    <meta name="description"
+          content="A beautiful birthday universe created especially for RIHA FATIMA.">
+
+    <meta name="author" content="HUSSAIN ALI">
+
     <title>RIHA FATIMA | Birthday Universe</title>
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- PREMIUM FONTS -->
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-    <!-- Icon library -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-    <!-- Main stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+          rel="stylesheet">
+
+    <!-- MAIN CSS -->
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <!-- ============================= -->
-    <!-- 01. GLOBAL BACKGROUND -->
-    <!-- ============================= -->
+    <!-- =====================================
+         GLOBAL ANIMATION CONTAINERS
+    ====================================== -->
 
-    <div id="background-universe">
-        <div class="stars-layer" id="stars-layer"></div>
-        <div class="particles-layer" id="particles-layer"></div>
-        <div class="ambient-glow glow-one"></div>
-        <div class="ambient-glow glow-two"></div>
-        <div class="ambient-glow glow-three"></div>
-    </div>
+    <div id="heart-container"></div>
+
+    <div id="balloon-container"></div>
+
+    <div id="confetti-container"></div>
+
+    <canvas id="starry-night-canvas"></canvas>
+
+    <canvas id="fireworks-canvas"></canvas>
 
 
-    <!-- ============================= -->
-    <!-- 02. LOADING SCREEN -->
-    <!-- ============================= -->
+    <!-- =====================================
+         PREMIUM LOADING SCREEN
+    ====================================== -->
 
-    <section id="loading-screen" class="screen active">
+    <div id="loading-screen">
 
         <div class="loading-content">
 
             <div class="loading-symbol">
-                <i class="fa-solid fa-star"></i>
+                ✦
             </div>
+
+            <p class="loading-small">
+                A SPECIAL UNIVERSE FOR
+            </p>
 
             <h1 class="loading-title">
-                Preparing a little universe
+                RIHA FATIMA
             </h1>
 
-            <p class="loading-subtitle">
-                Something special is waiting...
-            </p>
-
-            <div class="loading-bar-container">
-                <div id="loading-progress"></div>
+            <div class="loading-line">
+                <span></span>
             </div>
 
-            <span id="loading-percentage">0%</span>
+            <p class="loading-message">
+                Preparing something beautiful...
+            </p>
 
         </div>
-
-    </section>
-
-
-    <!-- ============================= -->
-    <!-- 03. SECRET ENTRY SCREEN -->
-    <!-- ============================= -->
-
-    <section id="entry-screen" class="screen">
-
-        <div class="entry-card">
-
-            <div class="entry-decoration">
-                <i class="fa-solid fa-moon"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-heart"></i>
-            </div>
-
-            <p class="entry-eyebrow">
-                A universe made especially for
-            </p>
-
-            <h1 class="entry-name">
-                Riha Fatima
-            </h1>
-
-            <p class="entry-description">
-                Some beautiful things are hidden behind
-                a little secret...
-            </p>
-
-            <div class="password-wrapper">
-
-                <label for="secret-password">
-                    Enter the secret password
-                </label>
-
-                <div class="password-input-container">
-
-                    <input
-                        type="password"
-                        id="secret-password"
-                        placeholder="Your secret key"
-                        autocomplete="off"
-                    >
-
-                    <button
-                        id="toggle-password"
-                        type="button"
-                        aria-label="Toggle password visibility"
-                    >
-                        <i class="fa-solid fa-eye"></i>
-                    </button>
-
-                </div>
-
-            </div>
-
-            <button
-                id="unlock-button"
-                class="primary-button"
-                type="button"
-            >
-                <span>Unlock the Universe</span>
-                <i class="fa-solid fa-arrow-right"></i>
-            </button>
-
-            <p id="entry-error" class="error-message">
-                That wasn't the right key. Try again.
-            </p>
-
-            <div class="entry-footer">
-                <span>Made with a special thought</span>
-                <i class="fa-solid fa-sparkles"></i>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ============================= -->
-    <!-- 04. MUSIC PLAYER -->
-    <!-- ============================= -->
-
-    <audio
-        id="background-music"
-        loop
-        preload="none"
-    >
-        <!-- Add your music file later -->
-    </audio>
-
-    <audio
-        id="sound-effects"
-        preload="none"
-    >
-        <!-- Sound effects will be added later -->
-    </audio>
-
-    <div id="music-widget" class="music-widget">
-
-        <button
-            id="music-toggle"
-            class="music-button"
-            type="button"
-            aria-label="Play or pause music"
-        >
-            <i class="fa-solid fa-play"></i>
-        </button>
-
-        <div class="music-info">
-            <span class="music-label">OUR LITTLE SOUNDTRACK</span>
-            <span id="music-status">Music is paused</span>
-        </div>
-
-        <button
-            id="music-volume"
-            type="button"
-            aria-label="Toggle sound"
-        >
-            <i class="fa-solid fa-volume-high"></i>
-        </button>
 
     </div>
 
 
-    <!-- ============================= -->
-    <!-- 05. MAIN WEBSITE -->
-    <!-- ============================= -->
+    <!-- =====================================
+         PASSWORD ENTRY SCREEN
+    ====================================== -->
 
-    <main id="main-universe" class="hidden">
+    <section id="entry-screen"
+             class="entry-screen">
 
+        <div class="entry-background">
 
-        <!-- ============================= -->
-        <!-- 05A. NAVIGATION -->
-        <!-- ============================= -->
+            <div class="entry-orb orb-one"></div>
 
-        <nav id="main-navigation">
+            <div class="entry-orb orb-two"></div>
 
-            <div class="nav-brand">
-                <span class="brand-symbol">✦</span>
-                <span>RIHA FATIMA</span>
+            <div class="entry-orb orb-three"></div>
+
+        </div>
+
+        <div class="entry-card">
+
+            <div class="entry-emblem">
+                ✧
             </div>
+
+            <p class="entry-overline">
+                A PRIVATE BIRTHDAY EXPERIENCE
+            </p>
+
+            <h1 class="entry-title">
+                For You
+            </h1>
+
+            <p class="entry-name">
+                RIHA FATIMA
+            </p>
+
+            <div class="entry-divider">
+                ✦
+            </div>
+
+            <p class="entry-description">
+                A little universe filled with
+                beautiful surprises is waiting.
+            </p>
+
+            <label for="password-input"
+                   class="password-label">
+
+                ENTER YOUR SECRET CODE
+
+            </label>
+
+            <div class="password-field">
+
+                <input
+                    type="password"
+                    id="password-input"
+                    placeholder="Enter secret code"
+                    autocomplete="off"
+                    aria-label="Secret password">
+
+                <button
+                    type="button"
+                    id="toggle-password"
+                    aria-label="Show or hide password">
+
+                    ◉
+
+                </button>
+
+            </div>
+
+            <p id="password-error"
+               class="password-error"
+               role="alert"
+               aria-live="polite">
+            </p>
 
             <button
-                id="menu-toggle"
                 type="button"
-                aria-label="Open menu"
-            >
-                <i class="fa-solid fa-bars"></i>
+                id="unlock-button"
+                class="unlock-button">
+
+                <span>UNLOCK YOUR UNIVERSE</span>
+
+                <span class="unlock-arrow">→</span>
+
             </button>
 
-            <div id="nav-links">
+            <p class="entry-footer">
+                MADE WITH LOVE ✦ JUST FOR YOU
+            </p>
 
-                <a href="#home-section">Home</a>
-                <a href="#letter-section">Letter</a>
-                <a href="#memories-section">Memories</a>
-                <a href="#gallery-section">Gallery</a>
-                <a href="#gift-section">Gifts</a>
-                <a href="#cake-section">Cake</a>
-                <a href="#final-section">Final Surprise</a>
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MAIN WEBSITE
+    ====================================== -->
+
+    <main id="main-content" hidden>
+
+        <!-- NEXT PARTS WILL CONTINUE HERE -->
+
+
+        <!-- =====================================
+             PREMIUM NAVIGATION
+        ====================================== -->
+
+        <header id="main-navigation"
+                class="main-navigation">
+
+            <div class="nav-container">
+
+                <a href="#home" class="nav-logo">
+                    <span class="nav-logo-symbol">✦</span>
+                    <span>RIHA FATIMA</span>
+                </a>
+
+                <button
+                    id="menu-toggle"
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+                <nav id="nav-links"
+                     class="nav-links"
+                     aria-label="Main navigation">
+
+                    <a href="#home">Home</a>
+                    <a href="#countdown">Countdown</a>
+                    <a href="#greeting">Greeting</a>
+                    <a href="#memories">Memories</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#surprises">Surprises</a>
+                    <a href="#celebration">Celebration</a>
+
+                </nav>
 
             </div>
 
-        </nav>
+        </header>
 
 
-        <!-- ============================= -->
-        <!-- 06. HERO / HOME SECTION -->
-        <!-- ============================= -->
+        <!-- SCROLL PROGRESS -->
 
-        <section id="home-section" class="page-section hero-section">
+        <div id="scroll-progress"
+             class="scroll-progress"
+             role="progressbar"
+             aria-valuemin="0"
+             aria-valuemax="100"
+             aria-valuenow="0">
+        </div>
 
-            <div class="hero-stars">
-                <span class="hero-star star-a">✦</span>
-                <span class="hero-star star-b">✧</span>
-                <span class="hero-star star-c">✦</span>
-                <span class="hero-star star-d">✧</span>
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section id="home"
+                 class="hero-section">
+
+            <div class="hero-background">
+
+                <div class="hero-glow hero-glow-one"></div>
+                <div class="hero-glow hero-glow-two"></div>
+
+                <div class="hero-stars">
+                    <span>✦</span>
+                    <span>✧</span>
+                    <span>✦</span>
+                    <span>✧</span>
+                    <span>✦</span>
+                </div>
+
             </div>
 
-            <div class="hero-content">
+            <div class="hero-content reveal">
 
-                <span class="hero-small-title">
-                    A CELEBRATION OF SOMEONE SPECIAL
-                </span>
+                <p class="hero-overline">
+                    A DAY AS SPECIAL AS YOU
+                </p>
 
-                <h1 id="hero-heading">
+                <div class="hero-small-line">
+                    <span></span>
+                    <span>26 FEBRUARY</span>
+                    <span></span>
+                </div>
+
+                <h1 class="hero-title">
+
                     Happy Birthday
+
+                    <span>RIHA FATIMA</span>
+
                 </h1>
 
-                <h2 class="hero-person-name">
-                    Riha Fatima
-                </h2>
-
-                <div class="hero-divider">
-                    <span></span>
-                    <i class="fa-solid fa-star"></i>
-                    <span></span>
+                <div class="hero-flower">
+                    ✿
                 </div>
 
-                <p id="hero-message">
-                    Today is a little more beautiful
-                    because it belongs to you
+                <p class="hero-description">
+                    Today, a beautiful universe celebrates
+                    the most special person in its story.
                 </p>
 
-                <button
-                    id="explore-button"
-                    class="primary-button"
-                    type="button"
-                >
-                    Explore Your Universe
-                    <i class="fa-solid fa-chevron-down"></i>
-                </button>
+                <div class="hero-typewriter">
 
-            </div>
+                    <span id="typewriter-text"></span>
 
-            <div class="scroll-indicator">
-                <span>SCROLL TO DISCOVER</span>
-                <i class="fa-solid fa-arrow-down"></i>
+                    <span class="typewriter-cursor">|</span>
+
+                </div>
+
+                <div class="hero-actions">
+
+                    <a href="#countdown"
+                       class="hero-button">
+
+                        EXPLORE YOUR UNIVERSE
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+
+                <div class="hero-scroll-indicator">
+
+                    <span>SCROLL TO EXPLORE</span>
+
+                    <span class="scroll-arrow">↓</span>
+
+                </div>
+
             </div>
 
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 07. BIRTHDAY COUNTDOWN -->
-        <!-- ============================= -->
+        <!-- =====================================
+             BIRTHDAY COUNTDOWN
+        ====================================== -->
 
-        <section
-            id="countdown-section"
-            class="page-section countdown-section"
-        >
+        <section id="countdown"
+                 class="countdown-section reveal">
 
             <div class="section-heading">
 
-                <span class="section-kicker">
-                    A SPECIAL MOMENT
-                </span>
+                <p class="section-overline">
+                    THE SPECIAL DAY
+                </p>
 
-                <h2>Time Until Your Day</h2>
+                <h2>Counting Every Moment</h2>
 
                 <p>
-                    Every second leads to another beautiful moment
+                    Every second brings us closer
+                    to your beautiful day.
                 </p>
 
             </div>
 
-            <div id="countdown-container">
+            <div class="countdown-card">
 
-                <div class="countdown-box">
-                    <span id="countdown-days">00</span>
-                    <label>Days</label>
+                <div class="countdown-decoration">
+                    ✧
                 </div>
 
-                <div class="countdown-box">
-                    <span id="countdown-hours">00</span>
-                    <label>Hours</label>
+                <h3 id="countdown-heading">
+                    Time Until Your Birthday
+                </h3>
+
+                <div class="countdown-grid">
+
+                    <div class="countdown-unit">
+                        <span id="countdown-days">00</span>
+                        <small>DAYS</small>
+                    </div>
+
+                    <div class="countdown-separator">:</div>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-hours">00</span>
+                        <small>HOURS</small>
+                    </div>
+
+                    <div class="countdown-separator">:</div>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-minutes">00</span>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div class="countdown-separator">:</div>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-seconds">00</span>
+                        <small>SECONDS</small>
+                    </div>
+
                 </div>
 
-                <div class="countdown-box">
-                    <span id="countdown-minutes">00</span>
-                    <label>Minutes</label>
-                </div>
-
-                <div class="countdown-box">
-                    <span id="countdown-seconds">00</span>
-                    <label>Seconds</label>
-                </div>
-
-            </div>
-
-            <p id="countdown-message"></p>
-
-        </section>
-
-
-        <!-- ============================= -->
-        <!-- 08. BIRTHDAY LETTER -->
-        <!-- ============================= -->
-
-        <section
-            id="letter-section"
-            class="page-section letter-section"
-        >
-
-            <div class="section-heading">
-
-                <span class="section-kicker">
-                    WORDS FROM THE HEART
-                </span>
-
-                <h2>A Letter For You</h2>
-
-                <p>
-                    A few words saved for your special day
+                <p class="countdown-date">
+                    26 FEBRUARY 2027
                 </p>
 
-            </div>
-
-            <div class="letter-envelope" id="letter-envelope">
-
-                <div class="envelope-visual">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>Open your letter</span>
-                </div>
-
-                <button
-                    id="open-letter-button"
-                    class="primary-button"
-                    type="button"
-                >
-                    Open Letter
-                    <i class="fa-solid fa-heart"></i>
-                </button>
-
-            </div>
-
-            <div
-                id="letter-content"
-                class="letter-content hidden"
-            >
-
-                <div class="letter-paper">
-
-                    <div class="letter-paper-decoration">
-                        ✦
-                    </div>
-
-                    <h3>Dear Riha Fatima</h3>
-
-                    <div
-                        id="letter-text"
-                        class="letter-text"
-                    >
-                        <!-- Letter text will be added later -->
-                    </div>
-
-                    <div class="letter-signature">
-                        With love and warm wishes
-                    </div>
-
+                <div class="countdown-bottom-symbol">
+                    ✦
                 </div>
 
             </div>
@@ -411,390 +409,1187 @@
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 09. MEMORY TIMELINE -->
-        <!-- ============================= -->
+        <!-- =====================================
+             BACKGROUND MUSIC CONTROL
+        ====================================== -->
 
-        <section
-            id="memories-section"
-            class="page-section memories-section"
-        >
-
-            <div class="section-heading">
-
-                <span class="section-kicker">
-                    LITTLE MOMENTS
-                </span>
-
-                <h2>A Timeline Of Memories</h2>
-
-                <p>
-                    Some moments deserve their own little place
-                </p>
-
-            </div>
-
-            <div id="memory-timeline">
-
-                <article class="memory-card">
-
-                    <div class="memory-marker">
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-
-                    <div class="memory-content">
-
-                        <span class="memory-date">
-                            MEMORY 01
-                        </span>
-
-                        <h3>First Special Memory</h3>
-
-                        <p>
-                            <!-- Add memory text later -->
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <article class="memory-card">
-
-                    <div class="memory-marker">
-                        <i class="fa-solid fa-heart"></i>
-                    </div>
-
-                    <div class="memory-content">
-
-                        <span class="memory-date">
-                            MEMORY 02
-                        </span>
-
-                        <h3>A Beautiful Moment</h3>
-
-                        <p>
-                            <!-- Add memory text later -->
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <article class="memory-card">
-
-                    <div class="memory-marker">
-                        <i class="fa-solid fa-moon"></i>
-                    </div>
-
-                    <div class="memory-content">
-
-                        <span class="memory-date">
-                            MEMORY 03
-                        </span>
-
-                        <h3>Another Little Story</h3>
-
-                        <p>
-                            <!-- Add memory text later -->
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- ============================= -->
-        <!-- 10. PHOTO GALLERY -->
-        <!-- ============================= -->
-
-        <section
-            id="gallery-section"
-            class="page-section gallery-section"
-        >
-
-            <div class="section-heading">
-
-                <span class="section-kicker">
-                    A COLLECTION OF MOMENTS
-                </span>
-
-                <h2>Our Memory Gallery</h2>
-
-                <p>
-                    Little snapshots saved in a special place
-                </p>
-
-            </div>
-
-            <div id="gallery-grid">
-
-                <button
-                    class="gallery-item"
-                    data-gallery-index="0"
-                    type="button"
-                >
-                    <img
-                        src="images/photo-1.jpg"
-                        alt="Memory photo one"
-                        loading="lazy"
-                    >
-                    <span class="gallery-caption">
-                        Memory One
-                    </span>
-                </button>
-
-                <button
-                    class="gallery-item"
-                    data-gallery-index="1"
-                    type="button"
-                >
-                    <img
-                        src="images/photo-2.jpg"
-                        alt="Memory photo two"
-                        loading="lazy"
-                    >
-                    <span class="gallery-caption">
-                        Memory Two
-                    </span>
-                </button>
-
-                <button
-                    class="gallery-item"
-                    data-gallery-index="2"
-                    type="button"
-                >
-                    <img
-                        src="images/photo-3.jpg"
-                        alt="Memory photo three"
-                        loading="lazy"
-                    >
-                    <span class="gallery-caption">
-                        Memory Three
-                    </span>
-                </button>
-
-                <button
-                    class="gallery-item"
-                    data-gallery-index="3"
-                    type="button"
-                >
-                    <img
-                        src="images/photo-4.jpg"
-                        alt="Memory photo four"
-                        loading="lazy"
-                    >
-                    <span class="gallery-caption">
-                        Memory Four
-                    </span>
-                </button>
-
-                <button
-                    class="gallery-item"
-                    data-gallery-index="4"
-                    type="button"
-                >
-                    <img
-                        src="images/photo-5.jpg"
-                        alt="Memory photo five"
-                        loading="lazy"
-                    >
-                    <span class="gallery-caption">
-                        Memory Five
-                    </span>
-                </button>
-
-                <button
-                    class="gallery-item"
-                    data-gallery-index="5"
-                    type="button"
-                >
-                    <img
-                        src="images/photo-6.jpg"
-                        alt="Memory photo six"
-                        loading="lazy"
-                    >
-                    <span class="gallery-caption">
-                        Memory Six
-                    </span>
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- ============================= -->
-        <!-- 11. GALLERY LIGHTBOX -->
-        <!-- ============================= -->
-
-        <div id="gallery-lightbox" class="lightbox hidden">
+        <div id="music-widget"
+             class="music-widget">
 
             <button
-                id="lightbox-close"
+                id="music-toggle"
                 type="button"
-                aria-label="Close gallery"
-            >
-                <i class="fa-solid fa-xmark"></i>
+                aria-label="Play or pause background music">
+
+                ♫
+
             </button>
 
-            <button
-                id="lightbox-prev"
-                type="button"
-                aria-label="Previous photo"
-            >
-                <i class="fa-solid fa-chevron-left"></i>
-            </button>
+            <div class="music-widget-info">
 
-            <div class="lightbox-content">
+                <span class="music-widget-title">
+                    OUR LITTLE MELODY
+                </span>
 
-                <img
-                    id="lightbox-image"
-                    src=""
-                    alt="Selected memory"
-                >
-
-                <p id="lightbox-caption"></p>
+                <span id="music-status">
+                    MUSIC PAUSED
+                </span>
 
             </div>
 
-            <button
-                id="lightbox-next"
-                type="button"
-                aria-label="Next photo"
-            >
-                <i class="fa-solid fa-chevron-right"></i>
-            </button>
+            <input
+                type="range"
+                id="music-volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.45"
+                aria-label="Music volume">
 
         </div>
 
 
-        <!-- ============================= -->
-        <!-- 12. INTERACTIVE GIFTS -->
-        <!-- ============================= -->
+        <!-- SOUND EFFECT CONTROL -->
 
-        <section
-            id="gift-section"
-            class="page-section gift-section"
-        >
+        <button
+            id="sound-toggle"
+            class="sound-toggle"
+            type="button"
+            aria-label="Toggle sound effects">
+
+            ♬
+
+        </button>
+
+
+        <!-- BACK TO TOP -->
+
+        <button
+            id="back-to-top"
+            class="back-to-top"
+            type="button"
+            aria-label="Back to top">
+
+            ↑
+
+        </button>
+
+        <!-- =====================================
+             SPECIAL BIRTHDAY GREETING
+        ====================================== -->
+
+        <section id="greeting"
+                 class="greeting-section reveal">
 
             <div class="section-heading">
 
-                <span class="section-kicker">
-                    LITTLE SURPRISES
-                </span>
+                <p class="section-overline">
+                    A MESSAGE FROM THE HEART
+                </p>
 
-                <h2>Three Little Gifts</h2>
+                <h2 id="special-birthday-greeting">
+                    A Beautiful Day For You
+                </h2>
 
                 <p>
-                    Each box has something waiting inside
+                    Some people make ordinary moments
+                    feel extraordinary.
                 </p>
 
             </div>
 
-            <div id="gift-grid">
+            <div class="greeting-card">
 
-                <button
-                    class="gift-box"
-                    data-gift="0"
-                    type="button"
-                >
-
-                    <div class="gift-icon">
-                        <i class="fa-solid fa-gift"></i>
-                    </div>
-
-                    <span>Gift One</span>
-                    <small>Tap to reveal</small>
-
-                </button>
-
-                <button
-                    class="gift-box"
-                    data-gift="1"
-                    type="button"
-                >
-
-                    <div class="gift-icon">
-                        <i class="fa-solid fa-gift"></i>
-                    </div>
-
-                    <span>Gift Two</span>
-                    <small>Tap to reveal</small>
-
-                </button>
-
-                <button
-                    class="gift-box"
-                    data-gift="2"
-                    type="button"
-                >
-
-                    <div class="gift-icon">
-                        <i class="fa-solid fa-gift"></i>
-                    </div>
-
-                    <span>Gift Three</span>
-                    <small>Tap to reveal</small>
-
-                </button>
-
-            </div>
-
-            <div id="gift-reveal" class="gift-reveal hidden">
-
-                <button
-                    id="gift-reveal-close"
-                    type="button"
-                    aria-label="Close gift"
-                >
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-
-                <div id="gift-reveal-icon">
-                    <i class="fa-solid fa-sparkles"></i>
+                <div class="greeting-card-decoration">
+                    ✧
                 </div>
 
-                <h3 id="gift-reveal-title"></h3>
+                <div class="greeting-quote">
+                    “
+                </div>
 
-                <p id="gift-reveal-message"></p>
+                <div class="greeting-lines">
+
+                    <p>
+                        Today is not just another date
+                        on the calendar.
+                    </p>
+
+                    <p>
+                        It is a celebration of your presence,
+                        your dreams and your beautiful journey.
+                    </p>
+
+                    <p>
+                        May this new chapter bring you
+                        countless reasons to smile.
+                    </p>
+
+                </div>
+
+                <div class="greeting-signature">
+
+                    <span>With love,</span>
+
+                    <strong>HUSSAIN ALI</strong>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="replay-greeting"
+                    class="greeting-replay">
+
+                    ↻ REPLAY GREETING
+
+                </button>
 
             </div>
 
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 13. BIRTHDAY CAKE -->
-        <!-- ============================= -->
+        <!-- =====================================
+             BIRTHDAY LETTER
+        ====================================== -->
 
-        <section
-            id="cake-section"
-            class="page-section cake-section"
-        >
+        <section id="birthday-letter"
+                 class="letter-section reveal">
 
             <div class="section-heading">
 
-                <span class="section-kicker">
-                    A BIRTHDAY TRADITION
-                </span>
+                <p class="section-overline">
+                    WORDS JUST FOR YOU
+                </p>
 
-                <h2>A Cake For Your Day</h2>
+                <h2>A Little Letter</h2>
 
                 <p>
-                    A little celebration of another beautiful year
+                    A few words that deserve their
+                    own special place.
                 </p>
 
             </div>
 
-            <div id="cake-interaction">
+            <article class="letter-card">
 
-                <div id="cake-visual">
+                <div class="letter-top-decoration">
+                    <span>✦</span>
+                    <span>✧</span>
+                    <span>✦</span>
+                </div>
 
-                    <!-- Cake illustration will be added with CSS -->
+                <p class="letter-date">
+                    26 FEBRUARY 2027
+                </p>
+
+                <h3>
+                    Dear RIHA FATIMA,
+                </h3>
+
+                <div class="letter-body">
+
+                    <p>
+                        On this beautiful day, I want
+                        to celebrate you and everything
+                        that makes you special.
+                    </p>
+
+                    <p>
+                        May your days be filled with
+                        happiness, your heart with peace,
+                        and your future with beautiful
+                        possibilities.
+                    </p>
+
+                    <p>
+                        May every dream you carry
+                        find its way towards becoming
+                        a beautiful reality.
+                    </p>
+
+                    <p>
+                        This little universe has been
+                        created to make your birthday
+                        feel a little more memorable.
+                    </p>
+
+                </div>
+
+                <div class="letter-bottom">
+
+                    <span>Wishing you endless happiness</span>
+
+                    <strong>HUSSAIN ALI</strong>
+
+                    <div class="letter-heart">
+                        ♡
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- =====================================
+             BIRTHDAY THEME SWITCHER
+        ====================================== -->
+
+        <section id="theme-section"
+                 class="theme-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    CHOOSE YOUR ATMOSPHERE
+                </p>
+
+                <h2>Change The Universe</h2>
+
+                <p>
+                    Give this little world a different mood.
+                </p>
+
+            </div>
+
+            <div class="theme-options">
+
+                <button
+                    type="button"
+                    class="theme-option active"
+                    data-theme="rose"
+                    aria-pressed="true">
+
+                    <span class="theme-swatch rose-swatch"></span>
+
+                    <span>Rose</span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="theme-option"
+                    data-theme="lavender"
+                    aria-pressed="false">
+
+                    <span class="theme-swatch lavender-swatch"></span>
+
+                    <span>Lavender</span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="theme-option"
+                    data-theme="midnight"
+                    aria-pressed="false">
+
+                    <span class="theme-swatch midnight-swatch"></span>
+
+                    <span>Midnight</span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="theme-option"
+                    data-theme="gold"
+                    aria-pressed="false">
+
+                    <span class="theme-swatch gold-swatch"></span>
+
+                    <span>Golden</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MEMORY TIMELINE
+        ====================================== -->
+
+        <section id="memories"
+                 class="timeline-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    LITTLE MOMENTS
+                </p>
+
+                <h2>Our Memory Timeline</h2>
+
+                <p>
+                    Every beautiful story is made
+                    of meaningful little moments.
+                </p>
+
+            </div>
+
+            <div id="memory-timeline"
+                 class="memory-timeline">
+
+                <article class="memory-card">
+
+                    <div class="memory-marker">
+                        ✦
+                    </div>
+
+                    <div class="memory-content">
+
+                        <span class="memory-number">
+                            MEMORY 01
+                        </span>
+
+                        <h3>
+                            A Beautiful Beginning
+                        </h3>
+
+                        <p>
+                            Every special story begins
+                            with a moment worth remembering.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="memory-card">
+
+                    <div class="memory-marker">
+                        ✧
+                    </div>
+
+                    <div class="memory-content">
+
+                        <span class="memory-number">
+                            MEMORY 02
+                        </span>
+
+                        <h3>
+                            Little Things
+                        </h3>
+
+                        <p>
+                            Sometimes the smallest moments
+                            become the most meaningful memories.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="memory-card">
+
+                    <div class="memory-marker">
+                        ✦
+                    </div>
+
+                    <div class="memory-content">
+
+                        <span class="memory-number">
+                            MEMORY 03
+                        </span>
+
+                        <h3>
+                            Moments To Remember
+                        </h3>
+
+                        <p>
+                            A collection of moments that
+                            deserve a special place.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+        
+        <!-- =====================================
+             PREMIUM PHOTO GALLERY
+        ====================================== -->
+
+        <section id="gallery"
+                 class="gallery-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    A COLLECTION OF MOMENTS
+                </p>
+
+                <h2>Your Beautiful Gallery</h2>
+
+                <p>
+                    Every picture holds a moment
+                    worth keeping forever.
+                </p>
+
+            </div>
+
+            <div id="gallery-grid"
+                 class="gallery-grid">
+
+                <button class="gallery-item"
+                        type="button">
+
+                    <img src="images/photo-1.jpg"
+                         alt="Birthday memory one"
+                         loading="lazy">
+
+                    <span class="gallery-caption">
+                        Beautiful Moment
+                    </span>
+
+                </button>
+
+                <button class="gallery-item"
+                        type="button">
+
+                    <img src="images/photo-2.jpg"
+                         alt="Birthday memory two"
+                         loading="lazy">
+
+                    <span class="gallery-caption">
+                        A Special Memory
+                    </span>
+
+                </button>
+
+                <button class="gallery-item"
+                        type="button">
+
+                    <img src="images/photo-3.jpg"
+                         alt="Birthday memory three"
+                         loading="lazy">
+
+                    <span class="gallery-caption">
+                        Precious Moments
+                    </span>
+
+                </button>
+
+                <button class="gallery-item"
+                        type="button">
+
+                    <img src="images/photo-4.jpg"
+                         alt="Birthday memory four"
+                         loading="lazy">
+
+                    <span class="gallery-caption">
+                        Forever Remembered
+                    </span>
+
+                </button>
+
+                <button class="gallery-item"
+                        type="button">
+
+                    <img src="images/photo-5.jpg"
+                         alt="Birthday memory five"
+                         loading="lazy">
+
+                    <span class="gallery-caption">
+                        Little Happiness
+                    </span>
+
+                </button>
+
+                <button class="gallery-item"
+                        type="button">
+
+                    <img src="images/photo-6.jpg"
+                         alt="Birthday memory six"
+                         loading="lazy">
+
+                    <span class="gallery-caption">
+                        A Beautiful Smile
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- PHOTO LIGHTBOX -->
+
+            <div class="lightbox"
+                 aria-hidden="true">
+
+                <button
+                    type="button"
+                    id="lightbox-close"
+                    aria-label="Close photo viewer">
+
+                    ×
+
+                </button>
+
+                <button
+                    type="button"
+                    id="lightbox-prev"
+                    aria-label="Previous photo">
+
+                    ‹
+
+                </button>
+
+                <div class="lightbox-content">
+
+                    <img
+                        id="lightbox-image"
+                        src=""
+                        alt="Selected birthday memory">
+
+                    <p id="lightbox-caption"></p>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="lightbox-next"
+                    aria-label="Next photo">
+
+                    ›
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BIRTHDAY PHOTO SLIDESHOW
+        ====================================== -->
+
+        <section id="slideshow-section"
+                 class="slideshow-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    A LITTLE PHOTO STORY
+                </p>
+
+                <h2>Moments In Motion</h2>
+
+                <p>
+                    Let these memories tell their story.
+                </p>
+
+            </div>
+
+            <div id="birthday-slideshow"
+                 class="birthday-slideshow">
+
+                <div class="slide active">
+
+                    <img src="images/photo-1.jpg"
+                         alt="Birthday slideshow photo one"
+                         loading="lazy">
+
+                    <div class="slide-caption">
+                        A Moment To Remember
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="images/photo-2.jpg"
+                         alt="Birthday slideshow photo two"
+                         loading="lazy">
+
+                    <div class="slide-caption">
+                        Beautiful Memories
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="images/photo-3.jpg"
+                         alt="Birthday slideshow photo three"
+                         loading="lazy">
+
+                    <div class="slide-caption">
+                        Forever Special
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="images/photo-4.jpg"
+                         alt="Birthday slideshow photo four"
+                         loading="lazy">
+
+                    <div class="slide-caption">
+                        Your Beautiful World
+                    </div>
+
+                </div>
+
+                <div class="slideshow-controls">
+
+                    <button
+                        type="button"
+                        id="slide-prev"
+                        aria-label="Previous slide">
+
+                        ‹
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="slide-play"
+                        aria-label="Pause slideshow">
+
+                        ❚❚
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="slide-next"
+                        aria-label="Next slide">
+
+                        ›
+
+                    </button>
+
+                </div>
+
+                <p id="slide-counter"
+                   class="slide-counter">
+
+                    1 / 4
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PREMIUM SECOND SLIDESHOW
+        ====================================== -->
+
+        <section id="premium-slideshow-section"
+                 class="premium-slideshow-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    THE BEAUTY OF EVERY FRAME
+                </p>
+
+                <h2>Another Little Story</h2>
+
+                <p>
+                    A second collection of beautiful frames.
+                </p>
+
+            </div>
+
+            <div id="premium-slideshow"
+                 class="premium-slideshow">
+
+                <div class="premium-slide active">
+
+                    <img src="images/photo-3.jpg"
+                         alt="Premium slideshow one"
+                         loading="lazy">
+
+                    <span class="premium-slide-caption">
+                        Frame One
+                    </span>
+
+                </div>
+
+                <div class="premium-slide">
+
+                    <img src="images/photo-4.jpg"
+                         alt="Premium slideshow two"
+                         loading="lazy">
+
+                    <span class="premium-slide-caption">
+                        Frame Two
+                    </span>
+
+                </div>
+
+                <div class="premium-slide">
+
+                    <img src="images/photo-5.jpg"
+                         alt="Premium slideshow three"
+                         loading="lazy">
+
+                    <span class="premium-slide-caption">
+                        Frame Three
+                    </span>
+
+                </div>
+
+                <div class="premium-slide-controls">
+
+                    <button
+                        type="button"
+                        id="premium-slide-previous"
+                        aria-label="Previous premium slide">
+
+                        ‹
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="premium-slide-play"
+                        aria-label="Pause premium slideshow">
+
+                        ❚❚
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="premium-slide-next"
+                        aria-label="Next premium slide">
+
+                        ›
+
+                    </button>
+
+                </div>
+
+                <p id="premium-slide-counter">
+                    1 / 3
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PERSONAL PHOTO UPLOAD
+        ====================================== -->
+
+        <section id="photo-upload-section"
+                 class="photo-upload-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    MAKE IT PERSONAL
+                </p>
+
+                <h2>Add Your Own Memories</h2>
+
+                <p>
+                    Choose photos to preview them
+                    inside this birthday universe.
+                </p>
+
+            </div>
+
+            <div class="photo-upload-card">
+
+                <label for="photo-upload"
+                       class="photo-upload-label">
+
+                    <span class="upload-icon">
+                        +
+                    </span>
+
+                    <strong>
+                        SELECT YOUR PHOTOS
+                    </strong>
+
+                    <small>
+                        Choose up to 10 image files
+                    </small>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="photo-upload"
+                    accept="image/*"
+                    multiple>
+
+                <div id="photo-upload-preview"
+                     class="photo-upload-preview">
+
+                </div>
+
+                <button
+                    type="button"
+                    id="clear-uploaded-photos"
+                    class="clear-uploaded-photos">
+
+                    CLEAR UPLOADED PHOTOS
+
+                </button>
+
+            </div>
+
+        </section>
+        
+        <!-- =====================================
+             INTERACTIVE BIRTHDAY GIFTS
+        ====================================== -->
+
+        <section id="surprises"
+                 class="gifts-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    SOMETHING SPECIAL FOR YOU
+                </p>
+
+                <h2>Six Little Surprises</h2>
+
+                <p>
+                    Each gift holds a different
+                    little birthday surprise.
+                </p>
+
+            </div>
+
+            <div id="gift-grid"
+                 class="gift-grid">
+
+                <button class="gift-box"
+                        type="button"
+                        aria-label="Open surprise gift one">
+
+                    <span class="gift-number">01</span>
+                    <span class="gift-icon">🎁</span>
+                    <span class="gift-label">Surprise One</span>
+
+                </button>
+
+                <button class="gift-box"
+                        type="button"
+                        aria-label="Open surprise gift two">
+
+                    <span class="gift-number">02</span>
+                    <span class="gift-icon">💝</span>
+                    <span class="gift-label">Surprise Two</span>
+
+                </button>
+
+                <button class="gift-box"
+                        type="button"
+                        aria-label="Open surprise gift three">
+
+                    <span class="gift-number">03</span>
+                    <span class="gift-icon">🌹</span>
+                    <span class="gift-label">Surprise Three</span>
+
+                </button>
+
+                <button class="gift-box"
+                        type="button"
+                        aria-label="Open surprise gift four">
+
+                    <span class="gift-number">04</span>
+                    <span class="gift-icon">✨</span>
+                    <span class="gift-label">Surprise Four</span>
+
+                </button>
+
+                <button class="gift-box"
+                        type="button"
+                        aria-label="Open surprise gift five">
+
+                    <span class="gift-number">05</span>
+                    <span class="gift-icon">💌</span>
+                    <span class="gift-label">Surprise Five</span>
+
+                </button>
+
+                <button class="gift-box"
+                        type="button"
+                        aria-label="Open surprise gift six">
+
+                    <span class="gift-number">06</span>
+                    <span class="gift-icon">💎</span>
+                    <span class="gift-label">Surprise Six</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- GIFT REVEAL WINDOW -->
+
+            <div id="gift-reveal"
+                 class="gift-reveal"
+                 aria-hidden="true">
+
+                <div class="gift-reveal-card">
+
+                    <button
+                        type="button"
+                        id="gift-reveal-close"
+                        aria-label="Close gift">
+
+                        ×
+
+                    </button>
+
+                    <div id="gift-reveal-icon"
+                         class="gift-reveal-icon">
+
+                        🎁
+
+                    </div>
+
+                    <p class="section-overline">
+                        A LITTLE SURPRISE
+                    </p>
+
+                    <h3 id="gift-reveal-title">
+                        A Special Gift
+                    </h3>
+
+                    <p id="gift-reveal-message">
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PREMIUM GIFT COLLECTION
+        ====================================== -->
+
+        <section id="premium-gifts"
+                 class="premium-gifts-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    THE GIFT COLLECTION
+                </p>
+
+                <h2>More Beautiful Surprises</h2>
+
+                <p>
+                    There are still more little
+                    surprises waiting for you.
+                </p>
+
+            </div>
+
+            <div id="premium-gift-collection"
+                 class="premium-gift-collection">
+
+                <!-- Gifts will be generated by JavaScript -->
+
+            </div>
+
+            <div id="premium-gift-reveal"
+                 class="premium-gift-reveal"
+                 aria-hidden="true">
+
+                <div class="premium-gift-card">
+
+                    <button
+                        type="button"
+                        id="premium-gift-close"
+                        aria-label="Close premium gift">
+
+                        ×
+
+                    </button>
+
+                    <div class="premium-gift-symbol">
+                        ✧
+                    </div>
+
+                    <h3 id="premium-gift-title">
+                        A Beautiful Surprise
+                    </h3>
+
+                    <p id="premium-gift-message">
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECRET MESSAGE GENERATOR
+        ====================================== -->
+
+        <section id="secret-messages"
+                 class="secret-messages-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    A MESSAGE FROM YOUR UNIVERSE
+                </p>
+
+                <h2>Secret Little Messages</h2>
+
+                <p>
+                    There is always another beautiful
+                    message waiting to be discovered.
+                </p>
+
+            </div>
+
+            <div class="secret-message-card">
+
+                <div class="secret-message-symbol">
+                    ✉
+                </div>
+
+                <p id="secret-message-box"
+                   class="secret-message-box">
+
+                    Your special message is waiting...
+
+                </p>
+
+                <p id="secret-message-text"
+                   class="secret-message-text">
+
+                </p>
+
+                <button
+                    type="button"
+                    id="secret-message-button"
+                    class="secret-message-button">
+
+                    REVEAL A SECRET MESSAGE
+
+                    <span>✦</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             HIDDEN ENVELOPE
+        ====================================== -->
+
+        <section id="hidden-envelope"
+                 class="envelope-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    SOMETHING HIDDEN
+                </p>
+
+                <h2>A Letter Inside An Envelope</h2>
+
+                <p>
+                    Open this little envelope
+                    to discover its message.
+                </p>
+
+            </div>
+
+            <div class="surprise-envelope"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Open secret envelope">
+
+                <div class="envelope-icon">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-paper">
+                        <span>FOR RIHA FATIMA</span>
+                        <span>♡</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                </div>
+
+                <div class="envelope-message">
+
+                    <p>
+                        A MESSAGE JUST FOR YOU
+                    </p>
+
+                    <span>✦</span>
+
+                </div>
+
+            </div>
+
+            <p id="envelope-message-text"
+               class="envelope-message-text">
+
+            </p>
+
+                    </section>
+                    
+        <!-- =====================================
+             BIRTHDAY CAKE & CANDLES
+        ====================================== -->
+
+        <section id="birthday-cake"
+                 class="cake-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    MAKE A WISH
+                </p>
+
+                <h2>Your Birthday Cake</h2>
+
+                <p>
+                    A little birthday moment
+                    made especially for you.
+                </p>
+
+            </div>
+
+            <div class="cake-celebration">
+
+                <div class="cake-sparkles">
+                    <span>✦</span>
+                    <span>✧</span>
+                    <span>✦</span>
+                    <span>✧</span>
+                </div>
+
+                <div id="cake-visual"
+                     class="cake-visual"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Click the cake to blow out or relight the candles">
 
                     <div class="cake-candles">
 
@@ -812,170 +1607,1034 @@
 
                     </div>
 
-                    <div class="cake-layer cake-top"></div>
-                    <div class="cake-layer cake-middle"></div>
-                    <div class="cake-layer cake-bottom"></div>
+                    <div class="cake-top"></div>
+
+                    <div class="cake-middle">
+                        <span>HAPPY</span>
+                    </div>
+
+                    <div class="cake-bottom">
+                        <span>BIRTHDAY</span>
+                    </div>
+
+                    <div class="cake-plate"></div>
+
+                </div>
+
+                <p id="cake-message"
+                   class="cake-message">
+
+                    Tap the cake to make your birthday wish!
+
+                </p>
+
+                <p class="cake-instruction">
+                    ✦ CLICK THE CAKE TO INTERACT ✦
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BIRTHDAY WISH GENERATOR
+        ====================================== -->
+
+        <section id="birthday-wishes"
+                 class="wishes-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    WISHES FOR YOUR NEW CHAPTER
+                </p>
+
+                <h2>Birthday Wishes</h2>
+
+                <p>
+                    Discover a new beautiful wish
+                    every time you press the button.
+                </p>
+
+            </div>
+
+            <div class="wish-generator-card">
+
+                <div class="wish-decoration">
+                    ✧
+                </div>
+
+                <div class="wish-reveal">
+
+                    <div class="wish-icon">
+                        ✨
+                    </div>
+
+                    <p id="wish-text">
+                        May your birthday be filled
+                        with beautiful surprises,
+                        peaceful moments and endless happiness.
+                    </p>
 
                 </div>
 
                 <button
-                    id="blow-candles-button"
-                    class="primary-button"
                     type="button"
-                >
-                    <i class="fa-solid fa-wind"></i>
-                    Blow Out The Candles
+                    id="generate-wish"
+                    class="generate-wish-button">
+
+                    GENERATE ANOTHER WISH
+
+                    <span>✦</span>
+
                 </button>
 
-                <p id="cake-message"></p>
-
             </div>
 
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 14. WISH SECTION -->
-        <!-- ============================= -->
+        <!-- =====================================
+             SPECIAL BIRTHDAY MESSAGE GENERATOR
+        ====================================== -->
 
-        <section
-            id="wish-section"
-            class="page-section wish-section"
-        >
+        <section id="birthday-message-section"
+                 class="birthday-message-section reveal">
 
             <div class="section-heading">
 
-                <span class="section-kicker">
-                    MAKE A WISH
-                </span>
+                <p class="section-overline">
+                    A NEW WISH FOR YOU
+                </p>
 
-                <h2>A Wish For Your Future</h2>
+                <h2>Another Birthday Message</h2>
 
                 <p>
-                    A little moment to imagine beautiful things
+                    Let the universe choose
+                    a special birthday message.
                 </p>
 
             </div>
 
-            <button
-                id="wish-reveal-button"
-                class="primary-button"
-                type="button"
-            >
-                Reveal Your Birthday Wish
-                <i class="fa-solid fa-star"></i>
-            </button>
+            <div class="birthday-message-card">
 
-            <div id="wish-reveal" class="wish-reveal hidden">
-
-                <div class="wish-symbol">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <div class="birthday-message-symbol">
+                    ♡
                 </div>
 
-                <p id="wish-text"></p>
+                <p id="birthday-message-output">
+                    A beautiful new chapter begins
+                    with another birthday.
+                </p>
+
+                <div id="birthday-age"
+                     class="birthday-age">
+
+                </div>
+
+                <button
+                    type="button"
+                    id="generate-birthday-message"
+                    class="generate-birthday-message">
+
+                    GENERATE BIRTHDAY MESSAGE
+
+                </button>
 
             </div>
 
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 15. SURPRISE ENVELOPE -->
-        <!-- ============================= -->
+        <!-- =====================================
+             SURPRISE COUNTDOWN REVEAL
+        ====================================== -->
 
-        <section
-            id="envelope-section"
-            class="page-section envelope-section"
-        >
+        <section id="surprise-countdown"
+                 class="surprise-countdown-section reveal">
 
             <div class="section-heading">
 
-                <span class="section-kicker">
-                    ONE MORE LITTLE THING
-                </span>
+                <p class="section-overline">
+                    A LITTLE WAIT FOR A BIG SURPRISE
+                </p>
 
-                <h2>A Hidden Message</h2>
+                <h2>Something Is Waiting</h2>
 
                 <p>
-                    There's something else waiting
+                    Get ready to reveal another
+                    special birthday surprise.
                 </p>
 
             </div>
 
-            <button
-                id="surprise-envelope-button"
-                class="surprise-envelope"
-                type="button"
-            >
+            <div class="surprise-countdown-card">
 
-                <span class="envelope-icon">
-                    <i class="fa-solid fa-envelope"></i>
-                </span>
+                <div class="surprise-countdown-decoration">
+                    ✧
+                </div>
 
-                <span>Open the envelope</span>
+                <div id="surprise-countdown-content"
+                     class="surprise-countdown-content">
 
-            </button>
+                    <div class="surprise-count-number">
+                        10
+                    </div>
 
-            <div
-                id="envelope-message"
-                class="envelope-message hidden"
-            >
+                    <p>
+                        YOUR SURPRISE IS GETTING READY
+                    </p>
 
-                <h3>A Special Message</h3>
+                </div>
 
-                <p id="envelope-message-text"></p>
+                <button
+                    type="button"
+                    id="reveal-surprise"
+                    class="reveal-surprise-button">
+
+                    REVEAL MY SURPRISE
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+        
+        <!-- =====================================
+             SPECIAL BIRTHDAY QUIZ
+        ====================================== -->
+
+        <section id="birthday-quiz-section"
+                 class="birthday-quiz-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    A LITTLE INTERACTIVE GAME
+                </p>
+
+                <h2>Birthday Quiz</h2>
+
+                <p>
+                    Let's see how many answers
+                    you can discover.
+                </p>
+
+            </div>
+
+            <div id="birthday-quiz"
+                 class="birthday-quiz-card">
+
+                <div class="quiz-top">
+
+                    <span class="quiz-label">
+                        SPECIAL QUIZ
+                    </span>
+
+                    <span class="quiz-symbol">
+                        ✦
+                    </span>
+
+                </div>
+
+                <div id="quiz-question"
+                     class="quiz-question">
+
+                    Your first question is waiting...
+
+                </div>
+
+                <div id="quiz-options"
+                     class="quiz-options">
+
+                </div>
+
+                <div id="quiz-result"
+                     class="quiz-result"
+                     aria-live="polite">
+
+                </div>
+
+                <button
+                    type="button"
+                    id="quiz-next"
+                    class="quiz-next">
+
+                    START QUIZ
+
+                </button>
 
             </div>
 
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 16. FINAL SURPRISE -->
-        <!-- ============================= -->
+        <!-- =====================================
+             BIRTHDAY LOVE METER
+        ====================================== -->
 
-        <section
-            id="final-section"
-            class="page-section final-section"
-        >
+        <section id="love-meter-section"
+                 class="love-meter-section reveal">
 
-            <div class="final-stars">
-                <span>✦</span>
-                <span>✧</span>
-                <span>✦</span>
-                <span>✧</span>
-                <span>✦</span>
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    A LITTLE BIT OF MAGIC
+                </p>
+
+                <h2>The Happiness Meter</h2>
+
+                <p>
+                    Let's measure the happiness
+                    of this beautiful birthday universe.
+                </p>
+
             </div>
 
-            <div class="final-content">
+            <div class="love-meter-card">
 
-                <span class="section-kicker">
-                    THE LAST PAGE
-                </span>
+                <div class="love-meter-symbol">
+                    ♡
+                </div>
+
+                <div class="love-meter-track">
+
+                    <div id="love-meter-progress"
+                         class="love-meter-progress">
+
+                    </div>
+
+                </div>
+
+                <p id="love-meter-percentage"
+                   class="love-meter-percentage">
+
+                    0%
+
+                </p>
+
+                <p id="love-meter-result"
+                   class="love-meter-result">
+
+                    Ready for a little birthday magic?
+
+                </p>
+
+                <button
+                    type="button"
+                    id="love-meter-start"
+                    class="love-meter-start">
+
+                    START THE METER
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             INTERACTIVE BIRTHDAY CALENDAR
+        ====================================== -->
+
+        <section id="calendar-section"
+                 class="calendar-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    SAVE THE SPECIAL DATE
+                </p>
+
+                <h2>Your Birthday Calendar</h2>
+
+                <p>
+                    A special date deserves
+                    a special place.
+                </p>
+
+            </div>
+
+            <div id="birthday-calendar"
+                 class="birthday-calendar">
+
+                <div class="calendar-header">
+
+                    <button
+                        type="button"
+                        id="calendar-previous"
+                        aria-label="Previous month">
+
+                        ‹
+
+                    </button>
+
+                    <h3 id="calendar-month">
+                        February 2027
+                    </h3>
+
+                    <button
+                        type="button"
+                        id="calendar-next"
+                        aria-label="Next month">
+
+                        ›
+
+                    </button>
+
+                </div>
+
+                <div class="calendar-weekdays">
+
+                    <span>Sun</span>
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+
+                </div>
+
+                <div class="calendar-days">
+
+                    <!-- Calendar dates generated by JavaScript -->
+
+                </div>
+
+                <div class="calendar-footer">
+
+                    <span class="calendar-highlight"></span>
+
+                    <p>
+                        26 FEBRUARY — YOUR SPECIAL DAY
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             BIRTHDAY WISH WALL
+        ====================================== -->
+
+        <section id="wish-wall-section"
+                 class="wish-wall-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    LEAVE A LITTLE MESSAGE
+                </p>
+
+                <h2>The Birthday Wish Wall</h2>
+
+                <p>
+                    Add a beautiful wish
+                    to this little collection.
+                </p>
+
+            </div>
+
+            <div class="wish-wall-card">
+
+                <div class="wish-wall-input-area">
+
+                    <textarea
+                        id="wish-wall-input"
+                        maxlength="200"
+                        rows="3"
+                        placeholder="Write a little birthday wish...">
+
+                    </textarea>
+
+                    <button
+                        type="button"
+                        id="add-wish"
+                        class="add-wish-button">
+
+                        ADD YOUR WISH
+
+                        <span>+</span>
+
+                    </button>
+
+                </div>
+
+                <div id="wish-wall-container"
+                     class="wish-wall-container">
+
+                    <!-- Wishes will appear here -->
+
+                </div>
+
+            </div>
+
+    </section>
+    
+        <!-- =====================================
+             BIRTHDAY FIREWORKS
+        ====================================== -->
+
+        <section id="fireworks-section"
+                 class="fireworks-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    LIGHT UP THE NIGHT
+                </p>
+
+                <h2>A Sky Full of Wishes</h2>
+
+                <p>
+                    Let's make this birthday
+                    a little more magical.
+                </p>
+
+            </div>
+
+            <div class="fireworks-card">
+
+                <div class="fireworks-visual">
+
+                    <div class="fireworks-decoration">
+                        ✦
+                    </div>
+
+                    <div class="fireworks-decoration">
+                        ✧
+                    </div>
+
+                    <div class="fireworks-decoration">
+                        ⋆
+                    </div>
+
+                    <p>
+                        MAKE A WISH
+                    </p>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="launch-fireworks"
+                    class="launch-fireworks">
+
+                    LAUNCH THE FIREWORKS ✨
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FLOATING BIRTHDAY BALLOONS
+        ====================================== -->
+
+        <section id="balloons-section"
+                 class="balloons-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    LET YOUR WISHES FLY
+                </p>
+
+                <h2>Release the Balloons</h2>
+
+                <p>
+                    Every balloon carries
+                    a beautiful birthday wish.
+                </p>
+
+            </div>
+
+            <div class="balloons-card">
+
+                <div class="balloons-preview">
+
+                    <span>🎈</span>
+                    <span>🎈</span>
+                    <span>🎈</span>
+                    <span>🎈</span>
+                    <span>🎈</span>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="release-balloons"
+                    class="release-balloons">
+
+                    RELEASE BALLOONS
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SPECIAL MEMORY CARDS
+        ====================================== -->
+
+        <section id="special-memories-section"
+                 class="special-memories-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    LITTLE PIECES OF HAPPINESS
+                </p>
+
+                <h2>Memories to Open</h2>
+
+                <p>
+                    Some moments deserve
+                    to be remembered forever.
+                </p>
+
+            </div>
+
+            <div id="special-memory-cards"
+                 class="special-memory-cards">
+
+                <!-- JavaScript creates memory cards here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             COPY BIRTHDAY MESSAGE
+        ====================================== -->
+
+        <section id="copy-message-section"
+                 class="copy-message-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    KEEP THIS MESSAGE
+                </p>
+
+                <h2>A Message to Keep</h2>
+
+                <p>
+                    A little birthday message
+                    worth saving.
+                </p>
+
+            </div>
+
+            <div class="copy-message-card">
+
+                <div class="copy-message-decoration">
+                    ❝
+                </div>
+
+                <p id="copy-message-text">
+
+                    RIHA FATIMA,
+                    may your birthday be filled
+                    with happiness, beautiful memories,
+                    endless smiles and countless blessings.
+
+                    You deserve a day as special
+                    as the happiness you bring
+                    into this world.
+
+                    HAPPY BIRTHDAY! 🌹
+
+                </p>
+
+                <button
+                    type="button"
+                    id="copy-birthday-message"
+                    class="copy-birthday-message">
+
+                    COPY BIRTHDAY MESSAGE
+
+                    <span>▢</span>
+
+                </button>
+
+            </div>
+
+        </section>
+        
+        <!-- =====================================
+             BIRTHDAY MUSIC PLAYLIST
+        ====================================== -->
+
+        <section id="playlist-section"
+                 class="playlist-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    MUSIC FOR YOUR SPECIAL DAY
+                </p>
+
+                <h2>Your Birthday Playlist</h2>
+
+                <p>
+                    A little music to make
+                    this celebration unforgettable.
+                </p>
+
+            </div>
+
+            <div class="playlist-card">
+
+                <div class="playlist-artwork">
+
+                    <span>♫</span>
+
+                    <div class="playlist-artwork-glow"></div>
+
+                </div>
+
+                <div class="playlist-information">
+
+                    <p class="playlist-label">
+                        NOW PLAYING
+                    </p>
+
+                    <h3 id="playlist-title">
+                        A Special Song
+                    </h3>
+
+                    <p id="playlist-artist">
+                        Birthday Collection
+                    </p>
+
+                </div>
+
+                <audio id="playlist-audio"
+                       preload="metadata">
+
+                </audio>
+
+                <div class="playlist-controls">
+
+                    <button
+                        type="button"
+                        id="playlist-previous"
+                        aria-label="Previous song">
+
+                        |◀
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="playlist-play"
+                        aria-label="Play or pause">
+
+                        ▶
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="playlist-next"
+                        aria-label="Next song">
+
+                        ▶|
+
+                    </button>
+
+                </div>
+
+                <p class="playlist-note">
+                    Your special collection of songs.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FINAL BIRTHDAY CELEBRATION
+        ====================================== -->
+
+        <section id="celebration"
+                 class="final-section reveal">
+
+            <div class="final-section-background">
+
+                <div class="final-glow final-glow-one"></div>
+
+                <div class="final-glow final-glow-two"></div>
+
+            </div>
+
+            <div class="final-section-content">
+
+                <p class="section-overline">
+                    THIS MOMENT IS ALL YOURS
+                </p>
+
+                <div class="final-crown">
+                    ♛
+                </div>
 
                 <h2 id="final-heading">
                     Happy Birthday
+                    <span>RIHA FATIMA</span>
                 </h2>
 
-                <h3>
-                    Riha Fatima
-                </h3>
-
-                <div class="final-divider">
-                    ✧ ───────── ✧
-                </div>
-
                 <p id="final-message">
-                    <!-- Final message will be added later -->
+
+                    May your every new day bring
+                    beautiful opportunities,
+                    happiness, peace and countless blessings.
+
+                    May your dreams find their way
+                    into reality.
+
+                    You deserve all the beautiful
+                    things life has to offer.
+
                 </p>
 
                 <button
-                    id="final-celebration-button"
-                    class="primary-button"
                     type="button"
-                >
-                    <i class="fa-solid fa-sparkles"></i>
-                    Celebrate Again
+                    id="final-celebrate"
+                    class="final-celebrate">
+
+                    CELEBRATE THIS MOMENT ✨
+
+                </button>
+
+                <div class="final-signature">
+
+                    Made with love
+
+                    <span>🌹</span>
+
+                    Just for RIHA FATIMA
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECRET MESSAGE GENERATOR
+        ====================================== -->
+
+        <section id="secret-message-section"
+                 class="secret-message-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    A LITTLE SECRET
+                </p>
+
+                <h2>A Message Just for You</h2>
+
+                <p>
+                    There's always another
+                    beautiful message waiting.
+                </p>
+
+            </div>
+
+            <div class="secret-message-card">
+
+                <div class="secret-message-icon">
+                    ✉
+                </div>
+
+                <div id="secret-message-box"
+                     class="secret-message-box">
+
+                    <p id="secret-message-text">
+
+                        Open a little secret
+                        to discover your message.
+
+                    </p>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="secret-message-button"
+                    class="secret-message-button">
+
+                    REVEAL MY SECRET
+
+                </button>
+
+            </div>
+
+        </section>
+        
+        <!-- =====================================
+             ACCESSIBILITY CONTROLS
+        ====================================== -->
+
+        <section id="accessibility-section"
+                 class="accessibility-section reveal">
+
+            <div class="section-heading">
+
+                <p class="section-overline">
+                    YOUR COMFORT MATTERS
+                </p>
+
+                <h2>Personalize Your Experience</h2>
+
+                <p>
+                    Adjust the website experience
+                    according to your comfort.
+                </p>
+
+            </div>
+
+            <div class="accessibility-card">
+
+                <div class="accessibility-heading">
+
+                    <span class="accessibility-icon">
+                        ⚙
+                    </span>
+
+                    <h3>Display Settings</h3>
+
+                </div>
+
+                <div class="accessibility-controls">
+
+                    <div class="accessibility-control">
+
+                        <div>
+                            <strong>Increase Text</strong>
+
+                            <p>Make text easier to read</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="font-increase"
+                            aria-label="Increase font size">
+
+                            A+
+
+                        </button>
+
+                    </div>
+
+                    <div class="accessibility-control">
+
+                        <div>
+                            <strong>Decrease Text</strong>
+
+                            <p>Make text smaller</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="font-decrease"
+                            aria-label="Decrease font size">
+
+                            A-
+
+                        </button>
+
+                    </div>
+
+                    <div class="accessibility-control">
+
+                        <div>
+                            <strong>Reset Text Size</strong>
+
+                            <p>Restore original text size</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="font-reset">
+
+                            RESET
+
+                        </button>
+
+                    </div>
+
+                    <div class="accessibility-control">
+
+                        <div>
+                            <strong>Reduce Motion</strong>
+
+                            <p>Reduce animated effects</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="reduce-motion"
+                            aria-pressed="false">
+
+                            OFF
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MAGICAL STARRY NIGHT
+        ====================================== -->
+
+        <section id="starry-night-section"
+                 class="starry-night-section reveal">
+
+            <div class="starry-night-content">
+
+                <p class="section-overline">
+                    UNDER A THOUSAND STARS
+                </p>
+
+                <h2>A Little Universe for You</h2>
+
+                <p>
+                    Every star carries a wish
+                    for your happiness.
+                </p>
+
+                <button
+                    type="button"
+                    id="starry-night-toggle"
+                    class="starry-night-toggle"
+                    aria-pressed="false">
+
+                    EXPLORE THE STARS ✦
+
                 </button>
 
             </div>
@@ -983,47 +2642,247 @@
         </section>
 
 
-        <!-- ============================= -->
-        <!-- 17. FOOTER -->
-        <!-- ============================= -->
+        <!-- =====================================
+             TYPEWRITER MESSAGE SECTION
+        ====================================== -->
 
-        <footer id="website-footer">
+        <section id="typewriter-section"
+                 class="typewriter-section reveal">
 
-            <div class="footer-symbol">
-                ✦
+            <div class="typewriter-card">
+
+                <span class="typewriter-decoration">
+                    ✧
+                </span>
+
+                <p class="typewriter-label">
+                    WORDS FROM THE HEART
+                </p>
+
+                <h2 id="typewriter-text"
+                    aria-live="polite">
+
+                    A beautiful birthday deserves
+                    beautiful words...
+
+                </h2>
+
+                <span class="typewriter-decoration">
+                    ✧
+                </span>
+
             </div>
 
-            <p>
-                A little universe created for a special day
-            </p>
+        </section>
 
-            <span id="footer-year"></span>
+
+        <!-- =====================================
+             ADDITIONAL BIRTHDAY MESSAGE
+        ====================================== -->
+
+        <section id="birthday-note-section"
+                 class="birthday-note-section reveal">
+
+            <div class="birthday-note-card">
+
+                <div class="birthday-note-icon">
+                    🌹
+                </div>
+
+                <p class="section-overline">
+                    ONE LAST LITTLE REMINDER
+                </p>
+
+                <h2>RIHA FATIMA</h2>
+
+                <p>
+                    Your birthday is not just
+                    another date on the calendar.
+
+                    It's a celebration of your existence,
+                    your dreams and all the beautiful
+                    possibilities ahead.
+
+                </p>
+
+                <div class="birthday-note-signature">
+                    Forever a special day ✨
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             WEBSITE FOOTER
+        ====================================== -->
+
+        <footer id="website-footer"
+                class="website-footer">
+
+            <div class="footer-inner">
+
+                <div class="footer-brand">
+
+                    <span class="footer-rose">
+                        🌹
+                    </span>
+
+                    <h2 id="footer-name">
+                        RIHA FATIMA
+                    </h2>
+
+                    <p>
+                        A little universe
+                        made for your special day.
+                    </p>
+
+                </div>
+
+                <div class="footer-divider"></div>
+
+                <div class="footer-bottom">
+
+                    <p>
+                        Made with love for
+                        <strong>RIHA FATIMA</strong>
+                    </p>
+
+                    <p>
+                        © <span id="footer-year">2026</span>
+                        All rights reserved.
+                    </p>
+
+                </div>
+
+                <a href="#home"
+                   class="footer-back-home">
+
+                    BACK TO THE BEGINNING ↑
+
+                </a>
+
+            </div>
 
         </footer>
 
 
+        <!-- =====================================
+             TOAST NOTIFICATION CONTAINER
+        ====================================== -->
+
+        <div id="toast-container"
+             class="toast-container"
+             aria-live="polite"
+             aria-atomic="true">
+
+        </div>
+        
+        <!-- =====================================
+             PREMIUM FLOATING MUSIC INDICATOR
+        ====================================== -->
+
+        <div class="music-visualizer"
+             id="music-visualizer"
+             aria-hidden="true">
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+
+        <!-- =====================================
+             BIRTHDAY DECORATIVE ELEMENTS
+        ====================================== -->
+
+        <div class="birthday-decorations"
+             aria-hidden="true">
+
+            <span class="decoration decoration-one">
+                ✧
+            </span>
+
+            <span class="decoration decoration-two">
+                ✦
+            </span>
+
+            <span class="decoration decoration-three">
+                ♡
+            </span>
+
+            <span class="decoration decoration-four">
+                ✧
+            </span>
+
+            <span class="decoration decoration-five">
+                ⋆
+            </span>
+
+        </div>
+
+
+        <!-- =====================================
+             PAGE ACCESSIBILITY ANNOUNCEMENTS
+        ====================================== -->
+
+        <div id="accessibility-announcer"
+             class="visually-hidden"
+             aria-live="polite"
+             aria-atomic="true">
+
+        </div>
+
+
+        <!-- =====================================
+             PREMIUM PAGE END DECORATION
+        ====================================== -->
+
+        <div class="page-end-decoration"
+             aria-hidden="true">
+
+            <span>✦</span>
+
+            <span>🌹</span>
+
+            <span>✦</span>
+
+        </div>
+        
+        <!-- =====================================
+             FINAL PAGE INITIALIZATION
+        ====================================== -->
+
+        <div id="website-status"
+             class="visually-hidden"
+             aria-live="polite">
+
+            RIHA FATIMA Birthday Website
+
+        </div>
+
     </main>
 
 
-    <!-- ============================= -->
-    <!-- 18. GLOBAL EFFECTS -->
-    <!-- ============================= -->
+    <!-- =========================================
+         BACKGROUND MUSIC AUDIO
+    ========================================== -->
 
-    <div id="confetti-container"></div>
-    <div id="toast-container"></div>
+    <audio
+        id="background-music"
+        loop
+        preload="none">
 
-    <button
-        id="back-to-top"
-        type="button"
-        aria-label="Back to top"
-    >
-        <i class="fa-solid fa-arrow-up"></i>
-    </button>
+    </audio>
 
 
-    <!-- ============================= -->
-    <!-- 19. JAVASCRIPT -->
-    <!-- ============================= -->
+    <!-- =========================================
+         PREMIUM WEBSITE JAVASCRIPT
+    ========================================== -->
 
     <script src="script.js"></script>
 
