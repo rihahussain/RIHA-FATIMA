@@ -4143,8 +4143,8 @@ RIHA.initBirthdayCalendar = function () {
 
     // Actual birthday details will be added later.
     const birthday = {
-        day: 1,
-        month: 1,
+        day: 26,
+        month: 2,
         year: 2027
     };
 
