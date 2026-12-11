@@ -317,7 +317,7 @@ RIHA.launchConfetti = function(amount) {
     }
 
 };
-
+RIHA.confetti = RIHA.launchConfetti;
 /* ==============================
    9. INITIALIZE CORE SYSTEM
 ============================== */
