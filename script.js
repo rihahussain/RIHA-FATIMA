@@ -220,7 +220,7 @@ RIHA.initRevealAnimations = function() {
     if (!("IntersectionObserver" in window)) {
 
         elements.forEach(function(element) {
-            element.classList.add("visible");
+            element.classList.add("active");
         });
 
         return;
@@ -233,7 +233,7 @@ RIHA.initRevealAnimations = function() {
 
                 if (entry.isIntersecting) {
 
-                    entry.target.classList.add("visible");
+                    entry.target.classList.add("active");
 
                     observer.unobserve(entry.target);
 
