@@ -80,7 +80,7 @@ RIHA.toast = function(message) {
 
     }, RIHA.config.toastDuration);
 };
-
+RIHA.showToast = RIHA.toast;
 /* ==============================
    4. MOBILE NAVIGATION
 ============================== */
